@@ -14,7 +14,7 @@ Here you will see my documentation.
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=UOg1hHmGIQQ">
-         <img src="https://github.com/EviIoannou/user-assistance-byevi/blob/main/yolanda-suen-1rsskca11-g-unsplash.jpg" style="width:100%;">
+         <img src="https://github.com/EviIoannou/user-assistance-byevi/blob/main/yolanda-suen-1rsskca11-g-unsplash.jpg" style="width:50%;">
       </a>
 </div>
 
