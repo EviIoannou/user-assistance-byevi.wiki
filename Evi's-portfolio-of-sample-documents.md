@@ -13,13 +13,9 @@ Here you will see my documentation.
 ![A bicycle in winter landscape](https://github.com/EviIoannou/user-assistance-byevi/blob/main/alessio-soggetti-HPpj2190tGs-unsplash.jpg)
 
 <div align="left">
-
       <a href="https://www.youtube.com/watch?v=UOg1hHmGIQQ">
-
-         <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
-
+         <img src="https://github.com/EviIoannou/user-assistance-byevi/blob/main/yolanda-suen-1rsskca11-g-unsplash.jpg" style="width:100%;">
       </a>
-
 </div>
 
 [evievi@outlook.com](mailto:evievi@outlook.com)
