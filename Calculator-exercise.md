@@ -1,11 +1,14 @@
 # Table of contents
 1. [Mobile calculator](#Mobile-phone-calculator)
-1. [Purpose](#Purpose)
+1. [Detailed overview](#Detailed-overview)
 1. [Example](#Example-of-addition)
 
 # Mobile phone calculator
-## Purpose
-Your mobile phone calculator has the following functions:
+## Summary
+In this section, you will find information about the basic features of the Calculator.
+
+## Detailed overview
+Your mobile phone calculator has the following functions in its standard mode:
 * Add numbers
 * Subtract numbers
 * Multiply numbers 
