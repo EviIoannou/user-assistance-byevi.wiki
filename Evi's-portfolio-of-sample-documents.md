@@ -1,7 +1,6 @@
 # Table of contents
 1. [Document title](#My-first-title) 
 1. [Document subtitle](#My-first-subtitle) 
-1. [Mobile calculator](#Mobile-phone-calculator)
 
 # My first title
 ## My first subtitle
